@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mama Fazil Hair Dressing School - Professional Hair Painting & Styling</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- ===== MARQUEE SECTION ===== -->
+    <div class="marquee-container">
+        <marquee behavior="scroll" direction="left" scrollamount="5">
+            📞 <strong>Mutuya Abdullah is the Creator</strong> - Reach him on: <strong>0788038536 / 0702958947</strong>
+        </marquee>
+    </div>
+
+    <!-- ===== NAVIGATION BAR ===== -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-scissors"></i>
+                <span>Mama Fazil Hair School</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#why-choose" class="nav-link">Why Choose Us</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Welcome to Mama Fazil Hair Dressing School</h1>
+            <p>Master the Art of Professional Hair Styling & Coloring</p>
+            <p class="hero-subtitle">🎨 Learn advanced hair painting techniques from industry experts</p>
+            <button class="cta-btn">
+                <i class="fas fa-phone"></i> Enroll Now
+            </button>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1562122176-8b437bb5feae?w=600&h=400&fit=crop" alt="Professional Hair Styling">
+        </div>
+    </section>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>About Mama Fazil Hair School</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Mama Fazil Hair Dressing School is a premier institution dedicated to training professional hair stylists, colorists, and beauticians. Located in the vibrant area of <strong>Luzira, Kampala</strong>, we provide comprehensive training in modern hair styling techniques, professional hair coloring, creative hair painting, and customer service excellence.</p>
+                    
+                    <p>With experienced instructors and hands-on training using professional-grade materials, we prepare our students for successful careers in the beauty industry. Our specialized programs focus on both traditional and contemporary hair styling methods.</p>
+
+                    <div class="about-highlights">
+                        <div class="highlight">
+                            <i class="fas fa-graduation-cap"></i>
+                            <p>Expert Instructors</p>
+                        </div>
+                        <div class="highlight">
+                            <i class="fas fa-paint-brush"></i>
+                            <p>Hair Painting Specialists</p>
+                        </div>
+                        <div class="highlight">
+                            <i class="fas fa-certificate"></i>
+                            <p>Certified Programs</p>
+                        </div>
+                        <div class="highlight">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <p>Luzira, Kampala</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1633613286991-611bcfef333f?w=400&h=500&fit=crop" alt="Hair Styling School">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SERVICES SECTION ===== -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2>Our Services & Courses</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fas fa-cut"></i>
+                    <h3>Basic Hair Cutting</h3>
+                    <p>Learn fundamental hair cutting techniques, scissor handling, clipper work, and precision styling for all hair types.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-wand-magic-sparkles"></i>
+                    <h3>Professional Hair Styling</h3>
+                    <p>Master contemporary styling methods including braids, weaves, twists, locs, and traditional African styles.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-palette"></i>
+                    <h3>Hair Painting & Coloring</h3>
+                    <p>Professional training in hair coloring, bleaching, toning, color correction, and artistic hair painting techniques.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-spray-can"></i>
+                    <h3>Creative Hair Painting</h3>
+                    <p>Advanced artistic techniques for vibrant colors, ombre, balayage, and custom color designs.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-spa"></i>
+                    <h3>Hair Care & Treatment</h3>
+                    <p>Learn proper hair care, scalp treatments, restoration methods, and healthy hair maintenance techniques.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-briefcase"></i>
+                    <h3>Salon Management</h3>
+                    <p>Business skills to start and run your own successful hair salon or beauty business.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== GALLERY - HAIR PAINTING ===== -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2>Hair Painting Gallery</h2>
+            <p class="gallery-subtitle">🎨 Beautiful examples of our students' hair coloring and painting work</p>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1562122176-8b437bb5feae?w=400&h=400&fit=crop" alt="Hair Coloring - Vibrant Red">
+                    <div class="overlay">
+                        <p>Vibrant Color Painting</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1559599810-46a6120a1eaf?w=400&h=400&fit=crop" alt="Professional Hair Styling">
+                    <div class="overlay">
+                        <p>Professional Styling</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?w=400&h=400&fit=crop" alt="Creative Color Blend">
+                    <div class="overlay">
+                        <p>Creative Blending</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&h=400&fit=crop" alt="Hair Color Transformation">
+                    <div class="overlay">
+                        <p>Hair Transformation</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&h=400&fit=crop" alt="Artistic Hair Painting">
+                    <div class="overlay">
+                        <p>Artistic Hair Painting</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop" alt="Modern Hair Design">
+                    <div class="overlay">
+                        <p>Modern Hair Design</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1522337660859-02fbefca6192?w=400&h=400&fit=crop" alt="Color Correction Expertise">
+                    <div class="overlay">
+                        <p>Color Expertise</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1569158916035-42c8a1833e78?w=400&h=400&fit=crop" alt="Advanced Coloring Techniques">
+                    <div class="overlay">
+                        <p>Advanced Techniques</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1499887142886-fd1cbc69571e?w=400&h=400&fit=crop" alt="Professional Hair Painting">
+                    <div class="overlay">
+                        <p>Professional Results</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== WHY CHOOSE US SECTION ===== -->
+    <section id="why-choose" class="why-choose">
+        <div class="container">
+            <h2>Why Choose Mama Fazil Hair School?</h2>
+            <div class="reasons-grid">
+                <div class="reason-card">
+                    <div class="reason-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>Expert Trainers</h3>
+                    <p>Learn from experienced hair professionals with years of industry experience and proven track records.</p>
+                </div>
+                <div class="reason-card">
+                    <div class="reason-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>Hair Painting Specialists</h3>
+                    <p>Specialize in modern hair coloring and artistic painting techniques used in salons worldwide.</p>
+                </div>
+                <div class="reason-card">
+                    <div class="reason-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>Quality Equipment</h3>
+                    <p>Access to professional-grade tools, products, and materials for authentic real-world training.</p>
+                </div>
+                <div class="reason-card">
+                    <div class="reason-icon">
+                        <i class="fas fa-hands-helping"></i>
+                    </div>
+                    <h3>Hands-On Training</h3>
+                    <p>Practical experience with real clients and models ensures you're job-ready upon graduation.</p>
+                </div>
+                <div class="reason-card">
+                    <div class="reason-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3>Certified Programs</h3>
+                    <p>Receive recognized certificates that boost your career prospects in the beauty industry.</p>
+                </div>
+                <div class="reason-card">
+                    <div class="reason-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3>Prime Location</h3>
+                    <p>Conveniently located in Luzira, Kampala with easy access and nearby amenities.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT SECTION ===== -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Contact Us Today</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-card">
+                        <i class="fas fa-phone"></i>
+                        <h3>Phone Numbers</h3>
+                        <p><a href="tel:0788176205"><strong>0788176205</strong></a></p>
+                        <p><a href="tel:0755147142"><strong>0755147142</strong></a></p>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h3>Location</h3>
+                        <p><strong>Luzira</strong></p>
+                        <p><strong>Kampala, Uganda</strong></p>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-clock"></i>
+                        <h3>Working Hours</h3>
+                        <p><strong>Mon - Fri:</strong> 8:00 AM - 5:00 PM</p>
+                        <p><strong>Saturday:</strong> 9:00 AM - 3:00 PM</p>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-user"></i>
+                        <h3>Creator</h3>
+                        <p><strong>Mutuya Abdullah</strong></p>
+                        <p><a href="tel:0788038536">0788038536</a> / <a href="tel:0702958947">0702958947</a></p>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <h3>Send us a Message</h3>
+                    <input type="text" placeholder="Your Full Name" id="name" required>
+                    <input type="email" placeholder="Your Email Address" id="email" required>
+                    <input type="tel" placeholder="Your Phone Number" id="phone">
+                    <select id="course" required>
+                        <option value="">Select Course of Interest</option>
+                        <option value="basic-cutting">Basic Hair Cutting</option>
+                        <option value="hair-styling">Professional Hair Styling</option>
+                        <option value="hair-coloring">Hair Painting & Coloring</option>
+                        <option value="creative-painting">Creative Hair Painting</option>
+                        <option value="hair-treatment">Hair Care & Treatment</option>
+                        <option value="salon-management">Salon Management</option>
+                    </select>
+                    <textarea placeholder="Your Message..." id="message" rows="5" required></textarea>
+                    <button type="submit" class="submit-btn">
+                        <i class="fas fa-paper-plane"></i> Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; <span id="year"></span> Mama Fazil Hair Dressing School. All rights reserved.</p>
+            <p>📍 Located in <strong>Luzira, Kampala, Uganda</strong></p>
+            <p>Created by <strong>Mutuya Abdullah</strong> | 📱 <strong>0788038536</strong> / <strong>0702958947</strong></p>
+            <p>Call us: <strong>0788176205</strong> / <strong>0755147142</strong></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-color: #8B4513;
+    --secondary-color: #D2691E;
+    --accent-color: #F4A460;
+    --light-bg: #FFF8DC;
+    --dark-text: #333;
+    --light-text: #f5f5f5;
+    --success-color: #27ae60;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: var(--dark-text);
+    overflow-x: hidden;
+    background: white;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ===== MARQUEE SECTION ===== */
+.marquee-container {
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+    color: var(--light-text);
+    padding: 12px 0;
+    font-weight: bold;
+    font-size: 14px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+marquee {
+    width: 100%;
+}
+
+/* ===== NAVIGATION BAR ===== */
+.navbar {
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--light-text);
+    font-size: 1.5rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.logo:hover {
+    transform: scale(1.05);
+}
+
+.logo i {
+    font-size: 2rem;
+    animation: scissorsMove 2s infinite;
+}
+
+@keyframes scissorsMove {
+    0%, 100% { transform: rotate(0deg); }
+    50% { transform: rotate(10deg); }
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+    align-items: center;
+}
+
+.nav-link {
+    color: var(--light-text);
+    text-decoration: none;
+    transition: all 0.3s ease;
+    font-weight: 500;
+    position: relative;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--accent-color);
+    transition: width 0.3s ease;
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+    width: 100%;
+}
+
+.nav-link:hover {
+    color: var(--accent-color);
+}
+
+.hamburger {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    gap: 5px;
+}
+
+.hamburger span {
+    width: 25px;
+    height: 3px;
+    background-color: var(--light-text);
+    transition: 0.3s ease;
+    border-radius: 2px;
+}
+
+.hamburger.active span:nth-child(1) {
+    transform: rotate(-45deg) translate(-8px, 8px);
+}
+
+.hamburger.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.hamburger.active span:nth-child(3) {
+    transform: rotate(45deg) translate(-7px, -7px);
+}
+
+/* ===== HERO SECTION ===== */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: linear-gradient(135deg, var(--light-bg) 0%, #f0e6d2 100%);
+    padding: 80px 20px;
+    min-height: 650px;
+    gap: 40px;
+}
+
+.hero-content {
+    flex: 1;
+    animation: slideInLeft 0.8s ease;
+}
+
+.hero-content h1 {
+    font-size: 3.2rem;
+    color: var(--primary-color);
+    margin-bottom: 20px;
+    line-height: 1.2;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.hero-content p {
+    font-size: 1.3rem;
+    color: var(--secondary-color);
+    margin-bottom: 15px;
+    font-weight: 500;
+}
+
+.hero-subtitle {
+    font-size: 1rem;
+    color: #555;
+    margin-bottom: 30px !important;
+}
+
+.cta-btn {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    color: white;
+    border: none;
+    padding: 16px 45px;
+    font-size: 1.1rem;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 6px 20px rgba(139, 69, 19, 0.3);
+    font-weight: bold;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.cta-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 30px rgba(139, 69, 19, 0.4);
+}
+
+.cta-btn:active {
+    transform: translateY(-1px);
+}
+
+.hero-image {
+    flex: 1;
+    animation: slideInRight 0.8s ease;
+}
+
+.hero-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 15px;
+    box
